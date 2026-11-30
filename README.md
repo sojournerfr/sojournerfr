@@ -39,5 +39,6 @@ French (native), English (B2), Spanish (basic)<br>
 <br>
 🛠️ Projects<br>
 • [R-Type](https://github.com/T3a1/RType-mirror) — networked multiplayer game in C++ (team project)<br>
+• [Bernstein](https://github.com/sojournerfr/bernstein) — Kubernetes deployment of a multi-service app on Azure (AKS), with autoscaling and zero-downtime updates<br>
 • [MyFTP](https://github.com/sojournerfr/myftp) — multi-client FTP server in C, following RFC 959<br>
 • [Panoramix](https://github.com/sojournerfr/panoramix) — multithreaded simulation in C with semaphores and mutexes<br>
