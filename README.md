@@ -15,6 +15,28 @@ Welcome to my universe 🪐<br>
 My nickname sojournerfr is a small nod to the Mars rover Sojourner from the Pathfinder mission —<br>
 because exploration isn’t only about space, it’s also about ideas.<br>
 <br>
+🎯 Currently looking for<br>
+A 5-month internship from April to August 2027, in embedded software, robotics or space systems<br>
+<br>
+🎓 Education<br>
+• Epitech Lille — Programme Grande École (2024–2029), robotics and cybersecurity track<br>
+• French Baccalauréat with honours (2024) — engineering sciences, physics, computer science, mathematics<br>
+<br>
+💼 Experience<br>
+• Full-stack developer intern, Emballages Gheysens Group (Sept. 2026 – Feb. 2027) — design of a custom in-house ERP<br>
+• Full-stack developer intern, DealyGo (Aug. – Dec. 2025) — built the first version of a start-up's web application<br>
+• Communication officer, Epitech Lille student union (2026–2027)<br>
+<br>
+🧰 Tech stack<br>
+• Languages: C, C++, Python, Rust, C#, Haskell<br>
+• Systems: Linux, TCP sockets, POSIX threads<br>
+• Embedded: Raspberry Pi, ESP32, Arduino<br>
+• DevOps: Git, Docker, Kubernetes<br>
+• Web: React, Node, PostgreSQL, MySQL<br>
+<br>
+🗣️ Languages<br>
+French (native), English (B2), Spanish (basic)<br>
+<br>
 🛠️ Projects<br>
 • [R-Type](https://github.com/T3a1/RType-mirror) — networked multiplayer game in C++ (team project)<br>
 • [MyFTP](https://github.com/sojournerfr/myftp) — multi-client FTP server in C, following RFC 959<br>
